@@ -49,6 +49,8 @@
 
 원본 기본 요소 데모와 WordPress 7.0.1 편집기 비교에서 외부 위치를 맞추기 위한 `translateY(-0.234375px)`가 작은 LIVE 배지의 배경 경계에 합성 차이를 만들었다. 같은 위치 보정을 외부 호스트의 레이아웃 여백으로 적용하자 3개 폭에서 실패가 해소되었다. 따라서 비교용 transform을 임의로 추가하지 않고, 외부 위치 보정이 필요하면 방법·이동량·전후 좌표를 증거에 남긴다. 내부 디자인 간격을 수정하는 보정은 금지한다. 근거는 `tests/editor/source-controls.e2e.mjs`와 `docs/analysis/evidence/source-controls/host-adjustments.json`이다. 다른 원본의 차이도 이 원인이라고 자동 판정하지 않는다.
 
+독립 패턴 비교에서는 외부 margin이 접혀 실제 좌표가 바뀌지 않는 경우를 확인했다. 이 경우 비교용 호스트의 padding을 사용하고, 각 폭에서 초기화한 뒤 실제 시작 좌표가 맞는지 검사한다. 계산된 CSS 문자열의 소수점 반올림이 다음 폭으로 누적되지 않게 한다. 내부 요소는 변경하지 않는다. `source-controls-standalone.e2e.mjs`의 138개 행·요소 비교가 모두 100% 일치했으며 보정량은 `docs/analysis/evidence/source-controls-standalone/host-adjustments.json`에 기록한다. 이는 해당 컴포넌트 비교 환경에서 검증된 절차다.
+
 ## 새 규칙이 필요한 경우
 
 기존 규칙으로 처리되지 않는 구조, 두 번째로 반복되는 예외, 공통 구성 변경이 다른 페이지에 영향을 주는 경우 아래 기록을 만든다. 반복 횟수만으로 검증 완료로 올리지 않는다.
