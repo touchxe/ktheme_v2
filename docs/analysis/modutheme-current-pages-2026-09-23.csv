@@ -1,0 +1,244 @@
+id,title,slug,status,parent,template
+7,"Elementor #7",,draft,0,default
+100,"KTheme Post 스타일 테스트",tmp-ktheme-post-style-test,publish,0,elementor_header_footer
+99,"KTHEME POST 전체 데모",ktheme-post-demo,publish,0,default
+762,"KTheme 관리형 사이트 브리핑",ktheme-local-managed-intake,publish,0,default
+159,Portfolio,portfolio,publish,0,default
+2,Sample Page,sample-page,publish,0,default
+2777,"style1-home 독립 원문",style1-home-독립-원문,publish,0,page-editable
+2780,"style1-home 독립 원문",style1-home-독립-원문-2,publish,0,page-editable
+2783,"style1-home 독립 원문",style1-home-독립-원문-3,publish,0,page-editable
+2776,"style1-home 저장 재편집 검증",style1-home-저장-재편집-검증,publish,0,page-editable
+2779,"style1-home 저장 재편집 검증",style1-home-저장-재편집-검증-2,publish,0,page-editable
+2782,"style1-home 저장 재편집 검증",style1-home-저장-재편집-검증-3,publish,0,page-editable
+2734,"style1-home-v1 독립 원문",style1-home-v1-독립-원문,publish,0,page-editable
+2761,"style1-home-v1 독립 원문",style1-home-v1-독립-원문-2,publish,0,page-editable
+2768,"style1-home-v1 독립 원문",style1-home-v1-독립-원문-3,publish,0,page-editable
+2733,"style1-home-v1 저장 재편집 검증",style1-home-v1-저장-재편집-검증,publish,0,page-editable
+2760,"style1-home-v1 저장 재편집 검증",style1-home-v1-저장-재편집-검증-2,publish,0,page-editable
+2767,"style1-home-v1 저장 재편집 검증",style1-home-v1-저장-재편집-검증-3,publish,0,page-editable
+2737,"style1-home-v3 독립 원문",style1-home-v3-독립-원문,publish,0,page-editable
+2736,"style1-home-v3 저장 재편집 검증",style1-home-v3-저장-재편집-검증,publish,0,page-editable
+241,"개인정보 처리방침",개인정보-보호-정책,publish,0,default
+709,"개인정보 처리방침",privacy,publish,0,default
+3,개인정보처리방침,privacy-policy,publish,0,default
+104,개인정보취급방침,이용약관-4,publish,0,default
+189,갤러리 스타일1,갤러리-스타일1,publish,0,default
+188,갤러리 스타일2,갤러리-스타일2,publish,0,default
+187,갤러리 스타일3,갤러리-스타일3,publish,0,default
+98,갤러리 스타일4,갤러리-스타일4,publish,0,default
+97,갤러리 스타일5,갤러리-스타일5,publish,0,default
+96,갤러리 스타일6,갤러리-스타일6,publish,0,default
+205,"게시판 – 고객센터",게시판-고객센터,publish,0,default
+153,계정,account,publish,0,default
+838,공동체,community,publish,0,page-editable
+841,다음세대,next-generation,publish,838,page-editable
+839,새가족,newcomers,publish,838,page-editable
+840,소그룹/구역,small-groups,publish,838,page-editable
+843,장년/시니어,senior-ministry,publish,838,page-editable
+842,청년부,youth-ministry,publish,838,page-editable
+800,"내 사업에 맞는 홈페이지 기획 시작",homepage-planner,draft,0,default
+861,디자인 라이브러리,design-library,publish,0,page-design-library
+238,디자인요소,디자인요소,publish,0,tmpl-redirect.php
+218,"가격표 – Pricing Tables",가격표-pricing-tables,publish,238,default
+222,"검색 – Search",검색-search,publish,238,default
+220,"글목록 – Posts",글목록-posts,publish,238,default
+118,"기능박스 – Feature Box",기능박스-feature-box,publish,238,default
+209,"대화창 – Modal",대화창-modal,publish,238,default
+240,디자인요소 – 색상,디자인요소-색상,publish,238,default
+227,"라벨 – Labels",라벨-labels,publish,238,default
+226,"라이트박스 – Lightbox",라이트박스-lightbox,publish,238,default
+121,매트릭스-metrics,매트릭스-metrics,publish,238,default
+223,"메뉴 – Menu",메뉴-menu,publish,238,default
+225,"목록리스트 – List",목록리스트-list,publish,238,default
+230,"문자스타일 – Typography",문자스타일-typography,publish,238,default
+217,"바 그래프 – Progress Bars",바-그래프-progress-bars,publish,238,default
+239,"버튼 – Buttons",버튼-buttons,publish,238,default
+206,색상,색상,publish,238,default
+125,서비스 STEP,서비스-step,publish,238,default
+216,"섹션/배경 – Sections & Parallax",섹션-배경-sections-parallax,publish,238,default
+215,"스티키요소 – Sticky Elements",스티키요소-sticky-elements,publish,238,default
+232,"슬라이더 – Carousel",슬라이더-carousel,publish,238,default
+229,"아이콘 – Icons",아이콘-icons,publish,238,default
+109,"아이콘박스 – Icon Box",icon-box,publish,238,default
+237,"아코디언 – Accordions",아코디언-accordions,publish,238,default
+236,"알림박스 – Alerts",알림박스-alerts,publish,238,default
+120,웨이브섹션-section-wave,웨이브섹션-section-wave,publish,238,default
+219,"이미지 프리뷰 – Image Preview",이미지-프리뷰-image-preview,publish,238,default
+228,"이미지박스 – Image Card",이미지박스-image-card,publish,238,elementor_header_footer
+124,이미지블럭-ImageBlock,이미지블럭-imageblock,publish,238,default
+224,"지도 – Maps",지도-maps,publish,238,default
+233,"카드박스 – Card",카드박스-card,publish,238,default
+108,"카드박스 – Cardbox",포트폴리오-portfolio,publish,238,default
+122,카로셀-스택형-carousel-stack,카로셀-스택형-carousel-stack,publish,238,default
+231,"카운트다운 – Counters",카운트다운-counters,publish,238,default
+210,"컨텍트 – Contact Form",컨텍트-contact-form,publish,238,default
+235,"클릭박스 – Call to Action",클릭박스-call-to-action,publish,238,default
+213,"타임라인 – Timeline",타임라인-timeline,publish,238,default
+214,탭 – Tabs,탭-tabs,publish,238,default
+123,텍스트 밑줄-text-unnderline,텍스트-밑줄-text-unnderline,publish,238,default
+211,"텍스트효과 – Word Rotator",텍스트효과-word-rotator,publish,238,elementor_header_footer
+212,"툴팁 – Tool Tips",툴팁-tool-tips,publish,238,default
+221,"팀원 – Members",팀원-members,publish,238,elementor_header_footer
+207,"팝업창 – Popup",팝업창-popup,publish,238,default
+208,"페이지네이션 – Pagenation",페이지네이션-pagenation,publish,238,default
+234,"페이지위치 – Breadcrumb",페이지위치-breadcrumb,publish,238,default
+119,히어로섹션-Hero Section,hero-sections,publish,238,default
+154,로그아웃,logout,publish,0,default
+157,로그인,login,publish,0,default
+155,멤버,members,publish,0,default
+804,문의,,draft,0,default
+5645,문의 모달 블록 시험,문의-모달-블록-시험,publish,0,default
+851,미디어,media,publish,0,page-editable
+853,교단소식,denomination-news,publish,851,page-editable
+852,교회소식,news,publish,851,page-editable
+854,영상,videos,publish,851,page-editable
+855,자료실,library,publish,851,page-editable
+152,비밀번호 재설정,password-reset,publish,0,default
+158,사용자,user,publish,0,default
+849,선교 안내,mission,publish,0,page-editable
+850,섬김 사역,serve,publish,849,page-editable
+806,소식,,draft,0,default
+106,쇼핑몰,쇼핑몰,publish,0,default
+130,Cart,cart,publish,106,default
+129,Checkout,checkout,publish,106,default
+128,My account,my-account,publish,106,default
+131,Shop,shop,publish,106,default
+186,스킨디자인,bbsskins,publish,0,tmpl-redirect.php
+175,"갤러리 1 – thumbnail-type1",갤러리-1-thumbnail-type1,publish,186,default
+174,"갤러리 1 쉐도우 – ktheme-thumbnail-type1-shadow",갤러리-1-쉐도우-ktheme-thumbnail-type1-shadow,publish,186,default
+165,"갤러리 10 – thumbnail-type10",갤러리-10-thumbnail-type10,publish,186,default
+164,"갤러리 11 – thumbnail-type11",갤러리-11-thumbnail-type11,publish,186,default
+163,"갤러리 12 – thumbnail-type12",갤러리-12-thumbnail-type12,publish,186,default
+150,"갤러리 12-라인 – thumbnail-type12",갤러리-12-라인-thumbnail-type12,publish,186,default
+162,"갤러리 13 – thumbnail-type13",갤러리-13-thumbnail-type13,publish,186,default
+161,"갤러리 14 – thumbnail-type14",gallery-14-thumbnail-type14,publish,186,default
+160,"갤러리 15 – thumbnail-type15",갤러리-15-thumbnail-type15,publish,186,default
+173,"갤러리 2 – thumbnail-type2",갤러리-2-thumbnail-type2,publish,186,default
+172,"갤러리 3 – thumbnail-type3",갤러리-3-thumbnail-type3,publish,186,default
+171,"갤러리 4 – thumbnail-type4",갤러리-4-thumbnail-type4,publish,186,default
+170,"갤러리 5 – thumbnail-type5",갤러리-5-thumbnail-type5,publish,186,default
+169,"갤러리 6 – thumbnail-type6",갤러리-6-thumbnail-type6,publish,186,default
+168,"갤러리 7 – thumbnail-type7",갤러리-7-thumbnail-type7,publish,186,default
+167,"갤러리 8 – thumbnail-type8",갤러리-8-thumbnail-type8,publish,186,default
+166,"갤러리 9 – thumbnail-type9",갤러리-9-thumbnail-type9,publish,186,default
+181,"목록형 1 – basic",목록형-1-basic,publish,186,default
+180,"목록형 2 – basic-no-border",목록형-2-basic-no-border,publish,186,default
+179,"목록형 날자 – basic-date",list-date-basic-date,publish,186,default
+134,"목록형 날자 – basic-date-box",목록형-날자-basic-date-box,publish,186,default
+178,"목록형 이벤트 – event",목록형-이벤트-event,publish,186,default
+144,목록형 자료실,목록형-자료실,publish,186,default
+151,슬라이더 1,슬라이더-1,publish,186,default
+133,슬라이더 1 – White,슬라이더-1-white,publish,186,default
+140,슬라이더 3,슬라이더-3,publish,186,default
+145,슬라이더2 (제품),슬라이더2-제품,publish,186,default
+139,"슬라이더4 – 제품사진",슬라이더4-제품사진,publish,186,default
+137,"슬라이더5 – 웹진형3col",슬라이더5-웹진형3col,publish,186,default
+136,슬라이더5 – 갤러리1,슬라이더5-갤러리1,publish,186,default
+135,"슬라이더7 – 웹진형3col – 제품소개2",슬라이더5-웹진형3col-제품소개2,publish,186,default
+132,"슬라이더8 – 3Col – 제품소개",슬라이더8-3col-제품소개,publish,186,default
+127,슬라이더9-이미지,슬라이더9-이미지,publish,186,default
+176,"웹진형 1 – webzine-type1",웹진형-1-webzine-type1,publish,186,default
+138,"웹진형 2 – webzine-type2",웹진형-2-webzine-type2,publish,186,default
+185,자주묻는 질문,자주묻는-질문,publish,186,default
+177,"자주묻는질문 – faq",자주묻는질문-faq,publish,186,default
+5736,"시각 비교 modutheme/page-source-website-kit",시각-비교-modutheme-page-source-website-kit,publish,0,page-editable
+5738,"시각 비교 modutheme/page-source-website-kit",시각-비교-modutheme-page-source-website-kit-2,publish,0,page-editable
+5740,"시각 비교 modutheme/page-source-website-kit",시각-비교-modutheme-page-source-website-kit-3,publish,0,page-editable
+5477,"시각 비교 modutheme/section-component-controls-demo",시각-비교-modutheme-section-component-controls-demo,publish,0,page-editable
+5478,"시각 비교 modutheme/section-component-fields-demo",시각-비교-modutheme-section-component-fields-demo,publish,0,page-editable
+1243,"시각 비교 modutheme/section-giving-account-details",시각-비교-modutheme-section-giving-account-details,publish,0,page-editable
+1241,"시각 비교 modutheme/section-giving-form",시각-비교-modutheme-section-giving-form,publish,0,page-editable
+1246,"시각 비교 modutheme/section-giving-form",시각-비교-modutheme-section-giving-form-2,publish,0,page-editable
+1244,"시각 비교 modutheme/section-giving-form + modutheme/section-giving-information + modutheme/section-giving-account-details",시각-비교-modutheme-section-giving-form-modutheme-section-giving-information-modutheme-section-giving-account-details,publish,0,page-editable
+1242,"시각 비교 modutheme/section-giving-information",시각-비교-modutheme-section-giving-information,publish,0,page-editable
+844,양육,training,publish,0,page-editable
+848,QT/묵상,qt,publish,844,page-editable
+845,새가족 과정,new-family-course,publish,844,page-editable
+846,성경공부,bible-study,publish,844,page-editable
+847,제자훈련,discipleship,publish,844,page-editable
+107,업종별 디자인,업종별-디자인,publish,0,default
+117,15 – 제조업 모던,메인-스타일1,publish,107,template-landing.php
+116,16 – 제조업 첨단,메인16-첨단제조설비,publish,107,template-landing.php
+115,17 – 기업 파트너,메인17,publish,107,template-landing.php
+114,18 – 기업 브랜딩,메인18,publish,107,template-landing.php
+111,19 – 공정 포트폴리오,메인19,publish,107,template-landing.php
+113,20 – 뉴스 포트폴리오,메인20,publish,107,template-landing.php
+112,21 – 문의 전환,메인21,publish,107,template-landing.php
+110,22 – IT기업 모던,figma-it-company-conversion-test-v2,publish,107,template-landing.php
+833,예배 안내,worship,publish,0,page-editable
+836,새벽기도,dawn-prayer,publish,833,page-editable
+835,수요예배,wednesday-worship,publish,833,page-editable
+837,주보,bulletin,publish,833,page-editable
+834,주일예배,sunday-worship,publish,833,page-editable
+805,예약,,draft,0,default
+664,"이메일 무단 수집 거부",email-collection-refusal,publish,0,default
+862,이메일 무단수집거부,email-policy,publish,0,page-editable
+183,이메일무단수집거부,이메일무단수집거부,publish,0,default
+182,이용약관,이용약관,publish,0,default
+665,이용약관,terms,publish,0,default
+101,"임시 Carousel 위젯 전체 테스트 202606230022",tmp-carousel-widget-full-202606230022,publish,0,template-parts/page-tmp-blank-100.php
+102,"임시 Carousel 위젯 테스트 202606222356",tmp-carousel-widget-202606222356,publish,0,default
+5931,자료실 본문 독립 원문,자료실-본문-독립-원문,publish,0,page-editable
+5941,자료실 본문 독립 원문,자료실-본문-독립-원문-2,publish,0,page-editable
+5930,자료실 본문 새 세션 검증,자료실-본문-새-세션-검증,publish,0,page-editable
+5940,자료실 본문 새 세션 검증,자료실-본문-새-세션-검증-2,publish,0,page-editable
+194,제품서비스,제품서비스,publish,0,tmpl-redirect.php
+142,서비스 소개,서비스소개-스타일6,publish,194,default
+147,서비스 소개,서비스소개-스타일5,publish,194,default
+191,서비스 소개,서비스소개-스타일3,publish,194,default
+192,서비스 소개,서비스소개-스타일2,publish,194,default
+193,서비스 소개,서비스소개-스타일1,publish,194,default
+148,서비스소개 스타일4,서비스소개-스타일4,publish,194,default
+190,제품안내 스타일1,제품안내-스타일1,publish,0,elementor_header_footer
+126,조직소개 스타일2,조직소개-스타일2,publish,0,default
+103,포트폴리오,portfoilo-2,publish,0,default
+105,포트폴리오,portfoilo,publish,0,default
+856,행정,admin-guide,publish,0,page-editable
+857,온라인 헌금,giving,publish,856,page-editable
+859,장소 사용 신청,facility-request,publish,856,page-editable
+858,증명서 발급,documents,publish,856,page-editable
+860,차량 사용 신청,vehicle-request,publish,856,page-editable
+802,홈,,draft,0,default
+490,"회사 소개 | Our Company",company-intro,publish,0,default
+803,"회사·브랜드 소개",,draft,0,default
+200,회사소개,회사소개,publish,0,tmpl-redirect.php
+184,Contact Us,contact-us,publish,200,default
+195,오시는 길,오시는-길,publish,200,default
+141,인재채용,인재채용,publish,200,template-parts/page-tmp-blank-100-notitle.php
+196,조직소개,조직소개,publish,200,default
+201,회사비전,회사비전,publish,200,template-parts/tmpl-redirect.php
+199,회사비전 스타일1,회사비전-스타일1,publish,201,default
+198,회사비전 스타일2,회사비전-스타일2,publish,201,elementor_header_footer
+204,회사소개 스타일1,회사소개-스타일1,publish,200,default
+203,회사소개 스타일2,회사소개-스타일2,publish,200,elementor_header_footer
+202,회사소개 스타일3,회사소개-스타일3,publish,200,default
+149,회사소개 스타일4,회사소개-스타일4,publish,200,default
+146,회사소개 스타일5,회사소개-스타일5,publish,200,default
+143,회사소개6,회사소개6,publish,200,template-parts/page-tmp-blank-100-notitle.php
+197,회사연혁,회사연혁,publish,200,default
+156,회원 가입,register,publish,0,default
+733,홈,home,publish,0,default
+731,교회소개,about,publish,0,page-editable
+831,섬기는 사람들,people,publish,731,page-editable
+832,연간일정,annual-schedule,publish,731,page-editable
+730,대표인사말,greeting,publish,731,default
+729,교회연혁,history,publish,0,page-editable
+728,비전,vision,publish,0,page-editable
+727,오시는 길,location,publish,0,page-editable
+726,사업분야,business,publish,0,default
+725,사업분야 – 스타일 1,service-1,publish,0,default
+724,사업분야 – 스타일 2,service-2,publish,0,default
+723,사업분야 – 스타일 3,service-3,publish,0,default
+722,제품/솔루션,products,publish,0,default
+721,제품소개 – 스타일 1,solution-1,publish,0,default
+720,제품소개 – 스타일 2,solution-2,publish,0,default
+719,제품소개 – 스타일 3,solution-3,publish,0,default
+718,제품목록 – 스타일 1,process,publish,0,default
+717,제품목록 – 스타일 2,apply,publish,0,default
+716,포트폴리오,portfolio-2,publish,0,default
+714,후원 안내,support,publish,0,page-editable
+713,공지사항,notice,publish,714,default
+712,FAQ,faq,publish,0,default
+711,문의하기,contact,publish,0,page-editable
+710,자료실,resources,publish,0,default
