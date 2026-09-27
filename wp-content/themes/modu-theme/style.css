@@ -5400,6 +5400,12 @@ body.modu-library-modal-open {
   margin-inline: 0;
 }
 
+.modu-page-width-full .modu-page-shell.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)),
+.modu-page-width-full .modu-page-shell .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+  width: 100%;
+  max-width: none;
+}
+
 .modu-template-section,
 .modu-content-query {
   padding: 0 0 88px;

@@ -50,4 +50,15 @@ describe("page width setting", () => {
       /\.modu-page-shell\s*\{[^}]*width:\s*min\(var\(--modu-max\),\s*calc\(100%\s*-\s*48px\)\)/,
     );
   });
+
+  it("removes WordPress constrained-layout limits from full-width page children", () => {
+    const styleCss = readThemeFile("style.css");
+
+    expect(styleCss).toMatch(
+      /\.modu-page-width-full\s+\.modu-page-shell\.is-layout-constrained\s*>\s*:where\(:not\(\.alignleft\):not\(\.alignright\):not\(\.alignfull\)\)/,
+    );
+    expect(styleCss).toMatch(
+      /\.modu-page-width-full\s+\.modu-page-shell\s+\.is-layout-constrained\s*>\s*:where\(:not\(\.alignleft\):not\(\.alignright\):not\(\.alignfull\)\)/,
+    );
+  });
 });
