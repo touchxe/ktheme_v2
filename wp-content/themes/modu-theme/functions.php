@@ -100,6 +100,24 @@ function modutheme_register_content_types(): void {
 }
 add_action( 'init', 'modutheme_register_content_types' );
 
+function modutheme_register_page_layout_meta(): void {
+	register_post_meta(
+		'page',
+		'_modu_full_width',
+		array(
+			'type'              => 'boolean',
+			'single'            => true,
+			'default'           => false,
+			'show_in_rest'      => true,
+			'sanitize_callback' => 'rest_sanitize_boolean',
+			'auth_callback'     => static function (): bool {
+				return current_user_can( 'edit_pages' );
+			},
+		)
+	);
+}
+add_action( 'init', 'modutheme_register_page_layout_meta' );
+
 function modutheme_maybe_flush_rewrite_rules(): void {
 	$version = wp_get_theme()->get( 'Version' );
 
@@ -1930,6 +1948,9 @@ function modutheme_render_photo_carousel_shortcode( $atts = array() ): string {
 add_shortcode( 'modutheme_photo_carousel', 'modutheme_render_photo_carousel_shortcode' );
 
 function modutheme_body_classes( array $classes ): array {
+	if ( is_page() && rest_sanitize_boolean( get_post_meta( get_queried_object_id(), '_modu_full_width', true ) ) ) {
+		$classes[] = 'modu-page-width-full';
+	}
 	if ( is_page( array( 'sunday-worship', 'wednesday-worship', 'dawn-prayer' ) ) ) {
 		$classes[] = 'modu-page-sunday-worship';
 	}
@@ -2257,6 +2278,25 @@ function modutheme_enqueue_assets(): void {
 }
 add_action( 'wp_enqueue_scripts', 'modutheme_enqueue_assets' );
 add_action( 'enqueue_block_editor_assets', 'modutheme_enqueue_assets' );
+
+function modutheme_enqueue_page_layout_settings(): void {
+	$screen = get_current_screen();
+
+	if ( ! $screen || 'post' !== $screen->base || 'page' !== $screen->post_type ) {
+		return;
+	}
+
+	$script_path = get_theme_file_path( 'assets/js/page-layout-settings.js' );
+
+	wp_enqueue_script(
+		'modu-theme-page-layout-settings',
+		get_theme_file_uri( 'assets/js/page-layout-settings.js' ),
+		array( 'wp-components', 'wp-data', 'wp-edit-post', 'wp-element', 'wp-plugins' ),
+		file_exists( $script_path ) ? (string) filemtime( $script_path ) : wp_get_theme()->get( 'Version' ),
+		true
+	);
+}
+add_action( 'enqueue_block_editor_assets', 'modutheme_enqueue_page_layout_settings' );
 
 function modutheme_enqueue_design_library_assets(): void {
 	if ( is_admin() || ! is_page( 'design-library' ) ) {

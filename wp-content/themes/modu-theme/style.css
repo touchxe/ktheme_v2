@@ -5394,6 +5394,12 @@ body.modu-library-modal-open {
   margin-inline: auto;
 }
 
+.modu-page-width-full .modu-page-shell {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
+
 .modu-template-section,
 .modu-content-query {
   padding: 0 0 88px;
