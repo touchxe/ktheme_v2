@@ -1,0 +1,24 @@
+{
+  "apiVersion": 3,
+  "name": "modutheme-engine/page-hero",
+  "version": "0.1.0",
+  "title": "공통 페이지 히어로",
+  "category": "theme",
+  "icon": "cover-image",
+  "description": "현재 페이지와 대표 메뉴를 읽어 제목·요약·위치·관련 페이지를 자동으로 표시합니다.",
+  "textdomain": "modutheme-engine",
+  "usesContext": ["postId", "postType"],
+  "attributes": {
+    "useThemeSettings": { "type": "boolean", "default": true },
+    "enabled": { "type": "boolean", "default": true },
+    "style": { "type": "string", "default": "clean" },
+    "imageUrl": { "type": "string", "default": "" },
+    "youtubeUrl": { "type": "string", "default": "" },
+    "accentColor": { "type": "string", "default": "#3a64f5" },
+    "textColor": { "type": "string", "default": "#0e1320" },
+    "overlayColor": { "type": "string", "default": "#0e1320" }
+  },
+  "supports": { "html": false, "customClassName": false },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

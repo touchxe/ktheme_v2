@@ -1,5 +1,7 @@
 <?php
 
+require_once __DIR__ . '/inc/page-hero-context.php';
+
 if ( ! function_exists( 'modutheme_setup' ) ) {
 	function modutheme_setup(): void {
 		add_theme_support( 'wp-block-styles' );
@@ -24,6 +26,11 @@ if ( ! function_exists( 'modutheme_setup' ) ) {
 	}
 }
 add_action( 'after_setup_theme', 'modutheme_setup' );
+
+function modutheme_enable_page_excerpts(): void {
+	add_post_type_support( 'page', 'excerpt' );
+}
+add_action( 'init', 'modutheme_enable_page_excerpts', 20 );
 
 function modutheme_register_content_types(): void {
 	register_post_type(
@@ -998,107 +1005,6 @@ function modutheme_redirect_legacy_slugs(): void {
 }
 add_action( 'template_redirect', 'modutheme_redirect_legacy_slugs' );
 
-function modutheme_page_sections(): array {
-	return array(
-		'about'       => array(
-			'title'       => modutheme_text( '\uAD50\uD68C\uC18C\uAC1C' ),
-			'description' => modutheme_text( '\uAD50\uD68C\uC758 \uC815\uCCB4\uC131, \uBE44\uC804, \uC0AC\uB78C\uB4E4\uACFC \uC5F0\uD601\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uAD50\uD68C\uC18C\uAC1C' ), 'slug' => 'about', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uC758 \uC0AC\uC5ED \uBC29\uD5A5\uACFC \uC18C\uAC1C\uB97C \uD655\uC778\uD558\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uBE44\uC804' ), 'slug' => 'vision', 'description' => modutheme_text( '\uAD50\uD68C\uAC00 \uD568\uAED8 \uD5A5\uD574\uAC00\uB294 \uBE44\uC804\uACFC \uAC00\uCE58\uB97C \uB098\uB215\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC12C\uAE30\uB294 \uC0AC\uB78C\uB4E4' ), 'slug' => 'people', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uB97C \uC12C\uAE30\uB294 \uC0AC\uB78C\uB4E4\uC744 \uC18C\uAC1C\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uAD50\uD68C\uC5F0\uD601' ), 'slug' => 'history', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uAC00 \uAC78\uC5B4\uC628 \uC2DC\uAC04\uACFC \uAE30\uB85D\uC744 \uC815\uB9AC\uD588\uC2B5\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC5F0\uAC04\uC77C\uC815' ), 'slug' => 'annual-schedule', 'description' => modutheme_text( '\uC62C\uD574\uC758 \uC8FC\uC694 \uC0AC\uC5ED\uACFC \uC77C\uC815\uC744 \uD55C\uB208\uC5D0 \uBCF4\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uC624\uC2DC\uB294 \uAE38' ), 'slug' => 'location', 'description' => modutheme_text( '\uC608\uBC30\uB2F9 \uC704\uCE58\uC640 \uBC29\uBB38 \uC548\uB0B4\uB97C \uD655\uC778\uD558\uC138\uC694.' ) ),
-			),
-		),
-		'worship'     => array(
-			'title'       => modutheme_text( '\uC608\uBC30 \uC548\uB0B4' ),
-			'description' => modutheme_text( '\uC8FC\uC77C\uC608\uBC30\uBD80\uD130 \uC0C8\uBCBD\uAE30\uB3C4\uAE4C\uC9C0, \uD568\uAED8 \uC608\uBC30\uD558\uB294 \uC2DC\uAC04\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uC608\uBC30 \uC548\uB0B4' ), 'slug' => 'worship', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uC758 \uC608\uBC30 \uD750\uB984\uACFC \uC548\uB0B4\uB97C \uD655\uC778\uD558\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uC8FC\uC77C\uC608\uBC30' ), 'slug' => 'sunday-worship', 'description' => modutheme_text( '\uC8FC\uC77C\uC608\uBC30 \uC2DC\uAC04\uACFC \uC7A5\uC18C, \uC608\uBC30 \uC815\uBCF4\uB97C \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC218\uC694\uC608\uBC30' ), 'slug' => 'wednesday-worship', 'description' => modutheme_text( '\uC218\uC694\uC608\uBC30\uC640 \uAE30\uB3C4\uD68C \uC548\uB0B4\uB97C \uD655\uC778\uD558\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uC0C8\uBCBD\uAE30\uB3C4' ), 'slug' => 'dawn-prayer', 'description' => modutheme_text( '\uD558\uB8E8\uB97C \uAE30\uB3C4\uB85C \uC5EC\uB294 \uC0C8\uBCBD\uAE30\uB3C4 \uC2DC\uAC04\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC8FC\uBCF4' ), 'slug' => 'bulletin', 'description' => modutheme_text( '\uC8FC\uAC04 \uC608\uBC30 \uC21C\uC11C\uC640 \uAD50\uD68C \uC18C\uC2DD\uC744 \uD655\uC778\uD558\uC138\uC694.' ) ),
-			),
-		),
-		'community'   => array(
-			'title'       => modutheme_text( '\uACF5\uB3D9\uCCB4' ),
-			'description' => modutheme_text( '\uC0C8\uAC00\uC871, \uC18C\uADF8\uB8F9, \uB2E4\uC74C\uC138\uB300\uC640 \uCCAD\uB144\uBD80\uAC00 \uD568\uAED8 \uC790\uB77C\uAC00\uB294 \uACF5\uB3D9\uCCB4\uB97C \uC548\uB0B4\uD569\uB2C8\uB2E4.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uACF5\uB3D9\uCCB4' ), 'slug' => 'community', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uC758 \uACF5\uB3D9\uCCB4 \uC0AC\uC5ED\uC744 \uD55C\uB208\uC5D0 \uBCF4\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uC0C8\uAC00\uC871' ), 'slug' => 'newcomers', 'description' => modutheme_text( '\uCC98\uC74C \uC624\uC2E0 \uBD84\uB4E4\uC744 \uC704\uD55C \uB4F1\uB85D\uACFC \uC815\uCC29 \uACFC\uC815\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC18C\uADF8\uB8F9/\uAD6C\uC5ED' ), 'slug' => 'small-groups', 'description' => modutheme_text( '\uC0B6\uC744 \uB098\uB204\uACE0 \uC11C\uB85C\uB97C \uB3CC\uBCF4\uB294 \uC18C\uADF8\uB8F9 \uACF5\uB3D9\uCCB4\uB97C \uC18C\uAC1C\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uB2E4\uC74C\uC138\uB300' ), 'slug' => 'next-generation', 'description' => modutheme_text( '\uC544\uC774\uB4E4\uACFC \uCCAD\uC18C\uB144\uC774 \uBCF5\uC74C \uC548\uC5D0\uC11C \uC790\uB77C\uAC00\uB294 \uC608\uBC30\uC640 \uAD50\uC721\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uCCAD\uB144\uBD80' ), 'slug' => 'youth-ministry', 'description' => modutheme_text( '\uCCAD\uB144\uB4E4\uC774 \uBBFF\uC74C\uACFC \uC0B6\uC744 \uD568\uAED8 \uC138\uC6CC\uAC00\uB294 \uC790\uB9AC\uC785\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC7A5\uB144/\uC2DC\uB2C8\uC5B4' ), 'slug' => 'senior-ministry', 'description' => modutheme_text( '\uC7A5\uB144\uACFC \uC2DC\uB2C8\uC5B4 \uC131\uB3C4\uB4E4\uC744 \uC704\uD55C \uC0AC\uC5ED\uACFC \uBAA8\uC784\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-			),
-		),
-		'training'    => array(
-			'title'       => modutheme_text( '\uC591\uC721' ),
-			'description' => modutheme_text( '\uC0C8\uAC00\uC871 \uACFC\uC815\uBD80\uD130 \uC81C\uC790\uD6C8\uB828\uAE4C\uC9C0, \uBBFF\uC74C\uC758 \uC131\uC7A5\uC744 \uB3D5\uB294 \uC591\uC721 \uACFC\uC815\uC785\uB2C8\uB2E4.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uC591\uC721' ), 'slug' => 'training', 'description' => modutheme_text( '\uC2E0\uC559\uC758 \uAE30\uCD08\uBD80\uD130 \uC131\uC7A5\uAE4C\uC9C0 \uD568\uAED8 \uAC78\uC5B4\uAC11\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC0C8\uAC00\uC871 \uACFC\uC815' ), 'slug' => 'new-family-course', 'description' => modutheme_text( '\uAD50\uD68C\uB97C \uC774\uD574\uD558\uACE0 \uACF5\uB3D9\uCCB4\uC5D0 \uC815\uCC29\uD558\uB294 \uACFC\uC815\uC785\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC131\uACBD\uACF5\uBD80' ), 'slug' => 'bible-study', 'description' => modutheme_text( '\uB9D0\uC500\uC744 \uAE4A\uC774 \uBC30\uC6B0\uACE0 \uC0B6\uC5D0 \uC801\uC6A9\uD558\uB294 \uACF5\uBD80\uC785\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC81C\uC790\uD6C8\uB828' ), 'slug' => 'discipleship', 'description' => modutheme_text( '\uC608\uC218\uB2D8\uC758 \uC81C\uC790\uB85C \uC0B4\uC544\uAC00\uB3C4\uB85D \uB3D5\uB294 \uD6C8\uB828 \uACFC\uC815\uC785\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( 'QT/\uBB35\uC0C1' ), 'slug' => 'qt', 'description' => modutheme_text( '\uB9E4\uC77C \uB9D0\uC500\uC73C\uB85C \uD558\uB8E8\uB97C \uC5EC\uB294 \uBB35\uC0C1 \uC790\uB8CC\uC785\uB2C8\uB2E4.' ) ),
-			),
-		),
-		'mission'     => array(
-			'title'       => modutheme_text( '\uC120\uAD50 \uC548\uB0B4' ),
-			'description' => modutheme_text( '\uAD6D\uB0B4\uC640 \uD574\uC678 \uC120\uAD50\uB97C \uD558\uB098\uC758 \uC120\uAD50 \uC548\uB0B4\uC5D0\uC11C \uD1B5\uD569\uD574 \uBCF4\uC5EC\uB4DC\uB9BD\uB2C8\uB2E4.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uC120\uAD50 \uC548\uB0B4' ), 'slug' => 'mission', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uC758 \uC120\uAD50 \uBC29\uD5A5\uACFC \uD611\uB825 \uC0AC\uC5ED\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC12C\uAE40 \uC0AC\uC5ED' ), 'slug' => 'serve', 'description' => modutheme_text( '\uAD50\uD68C\uC640 \uC9C0\uC5ED\uC744 \uC12C\uAE30\uB294 \uC0AC\uC5ED\uC744 \uC18C\uAC1C\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uD6C4\uC6D0 \uC548\uB0B4' ), 'slug' => 'support', 'description' => modutheme_text( '\uC120\uAD50\uC640 \uC12C\uAE40\uC5D0 \uD568\uAED8\uD558\uB294 \uD6C4\uC6D0 \uBC29\uBC95\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-			),
-		),
-		'media'       => array(
-			'title'       => modutheme_text( '\uBBF8\uB514\uC5B4' ),
-			'description' => modutheme_text( '\uAD50\uD68C\uC18C\uC2DD, \uAD50\uB2E8\uC18C\uC2DD, \uC124\uAD50, \uC601\uC0C1\uACFC \uC790\uB8CC\uB97C \uD55C\uACF3\uC5D0\uC11C \uBCF4\uC138\uC694.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uBBF8\uB514\uC5B4' ), 'slug' => 'media', 'description' => modutheme_text( '\uAC00\uD3C9\uAD50\uD68C\uC758 \uC8FC\uC694 \uCF58\uD150\uCE20\uB97C \uBAA8\uC544 \uBCF4\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uAD50\uD68C\uC18C\uC2DD' ), 'slug' => 'news', 'description' => modutheme_text( '\uAD50\uD68C\uC758 \uC0C8\uB85C\uC6B4 \uC18C\uC2DD\uACFC \uACF5\uC9C0\uB97C \uC804\uD574\uB4DC\uB9BD\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uAD50\uB2E8\uC18C\uC2DD' ), 'slug' => 'denomination-news', 'description' => modutheme_text( '\uAD50\uB2E8\uC758 \uC8FC\uC694 \uC18C\uC2DD\uC744 \uD568\uAED8 \uD655\uC778\uD558\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uC124\uAD50' ), 'slug' => 'sermons', 'description' => modutheme_text( '\uC8FC\uC77C\uC608\uBC30\uC640 \uC8FC\uC694 \uC608\uBC30\uC758 \uB9D0\uC500\uC744 \uB2E4\uC2DC \uBCF4\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uD589\uC0AC\uC568\uBC94' ), 'slug' => 'albums', 'description' => modutheme_text( '\uAD50\uD68C \uD589\uC0AC\uC640 \uACF5\uB3D9\uCCB4\uC758 \uC7A5\uBA74\uC744 \uC0AC\uC9C4\uC73C\uB85C \uB098\uB215\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC601\uC0C1' ), 'slug' => 'videos', 'description' => modutheme_text( '\uAD50\uD68C \uC0AC\uC5ED\uACFC \uC608\uBC30 \uC601\uC0C1\uC744 \uBAA8\uC544 \uBCF4\uC138\uC694.' ) ),
-				array( 'label' => modutheme_text( '\uC790\uB8CC\uC2E4' ), 'slug' => 'library', 'description' => modutheme_text( '\uC0AC\uC5ED\uACFC \uC2E0\uC559\uC0DD\uD65C\uC5D0 \uD544\uC694\uD55C \uC790\uB8CC\uB97C \uC81C\uACF5\uD569\uB2C8\uB2E4.' ) ),
-			),
-		),
-		'admin-guide' => array(
-			'title'       => modutheme_text( '\uD589\uC815' ),
-			'description' => modutheme_text( '\uD5CC\uAE08, \uC99D\uBA85\uC11C, \uACF5\uAC04\uACFC \uCC28\uB7C9 \uC2E0\uCCAD, \uBB38\uC758\uB97C \uC548\uB0B4\uD569\uB2C8\uB2E4.' ),
-			'items'       => array(
-				array( 'label' => modutheme_text( '\uD589\uC815' ), 'slug' => 'admin-guide', 'description' => modutheme_text( '\uAD50\uD68C \uD589\uC815 \uC0AC\uD56D\uACFC \uC8FC\uC694 \uC2E0\uCCAD \uCC3D\uAD6C\uB97C \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC628\uB77C\uC778 \uD5CC\uAE08' ), 'slug' => 'giving', 'description' => modutheme_text( '\uC628\uB77C\uC778 \uD5CC\uAE08 \uBC29\uBC95\uACFC \uACC4\uC88C \uC815\uBCF4\uB97C \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC99D\uBA85\uC11C \uBC1C\uAE09' ), 'slug' => 'documents', 'description' => modutheme_text( '\uAD50\uC801 \uBC0F \uD589\uC815 \uC99D\uBA85\uC11C \uBC1C\uAE09 \uC2E0\uCCAD\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uC7A5\uC18C \uC0AC\uC6A9 \uC2E0\uCCAD' ), 'slug' => 'facility-request', 'description' => modutheme_text( '\uAD50\uD68C \uACF5\uAC04 \uC0AC\uC6A9 \uC2E0\uCCAD \uC808\uCC28\uB97C \uC548\uB0B4\uD569\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uCC28\uB7C9 \uC0AC\uC6A9 \uC2E0\uCCAD' ), 'slug' => 'vehicle-request', 'description' => modutheme_text( '\uAD50\uD68C \uCC28\uB7C9 \uC0AC\uC6A9 \uC2E0\uCCAD \uC548\uB0B4\uC785\uB2C8\uB2E4.' ) ),
-				array( 'label' => modutheme_text( '\uBB38\uC758\uD558\uAE30' ), 'slug' => 'contact', 'description' => modutheme_text( '\uAD50\uD68C\uC5D0 \uD544\uC694\uD55C \uBB38\uC758\uB97C \uB0A8\uACA8\uC8FC\uC138\uC694.' ) ),
-			),
-		),
-	);
-}
-
-function modutheme_find_page_section( string $slug ): ?array {
-	foreach ( modutheme_page_sections() as $section_slug => $section ) {
-		foreach ( $section['items'] as $item ) {
-			if ( $slug === $item['slug'] ) {
-				return array(
-					'slug'    => $section_slug,
-					'section' => $section,
-					'item'    => $item,
-				);
-			}
-		}
-	}
-
-	return null;
-}
-
 function modutheme_page_hero_style_options(): array {
 	return array(
 		'clean'    => __( 'Clean', 'modu-theme' ),
@@ -1211,10 +1117,7 @@ function modutheme_render_page_hero_visual( string $style, array $settings ): st
 
 	$image_url = '' !== $settings['image_url'] ? $settings['image_url'] : modutheme_page_hero_default_image();
 
-	return '<div class="modu-page-hero__visual" aria-hidden="true">' .
-		'<img src="' . esc_url( $image_url ) . '" alt="" />' .
-		'<div class="modu-page-hero__side-card"><strong>' . esc_html__( '주일 ?�내', 'modu-theme' ) . '</strong><span>' . esc_html__( '1부 09:00 · 2부 11:00', 'modu-theme' ) . '</span></div>' .
-		'</div>';
+	return '<div class="modu-page-hero__visual"><img src="' . esc_url( $image_url ) . '" alt="" /></div>';
 }
 
 function modutheme_render_page_hero_shortcode(): string {
@@ -1232,63 +1135,7 @@ function modutheme_render_page_hero_shortcode(): string {
 		return '';
 	}
 
-	$current_slug = $page->post_name;
-	$match        = modutheme_find_page_section( $current_slug );
-	$title        = get_the_title( $page );
-	$description  = '';
-	$tabs         = '';
-
-	if ( null !== $match ) {
-		$section     = $match['section'];
-		$current     = $match['item'];
-		$description = $current['description'] ?? $section['description'];
-
-		$tab_links = array();
-		foreach ( $section['items'] as $item ) {
-			$is_active   = $current_slug === $item['slug'];
-			$tab_links[] = sprintf(
-				'<a class="%1$s" href="%2$s"%3$s>%4$s</a>',
-				$is_active ? 'is-active' : '',
-				esc_url( home_url( user_trailingslashit( $item['slug'] ) ) ),
-				$is_active ? ' aria-current="page"' : '',
-				esc_html( $item['label'] )
-			);
-		}
-
-		$tabs = sprintf(
-			'<nav class="modu-page-tabs" aria-label="%s">%s</nav>',
-			esc_attr( $section['title'] . ' ?�위 메뉴' ),
-			implode( '', $tab_links )
-		);
-	}
-
-	$breadcrumb = '<a href="' . esc_url( home_url( '/' ) ) . '"><svg class="modu-icon modu-icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>HOME</a>';
-	if ( null !== $match && $match['slug'] !== $current_slug ) {
-		$breadcrumb .= '<span>/</span><a href="' . esc_url( home_url( user_trailingslashit( $match['slug'] ) ) ) . '">' . esc_html( $match['section']['title'] ) . '</a>';
-	}
-	$breadcrumb .= '<span>/</span><strong>' . esc_html( $title ) . '</strong>';
-
-	$description_html = '' !== $description ? '<p>' . esc_html( $description ) . '</p>' : '';
-	$style            = $settings['style'];
-	$classes          = array(
-		'modu-page-hero',
-		'modu-shared-page-hero',
-		'modu-shared-page-hero--' . $style,
-	);
-	$style_attr       = sprintf(
-		'--modu-page-hero-accent:%1$s;--modu-page-hero-text:%2$s;--modu-page-hero-overlay:%3$s;',
-		esc_attr( $settings['accent_color'] ),
-		esc_attr( $settings['text_color'] ),
-		esc_attr( $settings['overlay_color'] )
-	);
-	$media_html       = modutheme_render_page_hero_media( $style, $settings );
-	$visual_html      = modutheme_render_page_hero_visual( $style, $settings );
-
-	return '<section class="' . esc_attr( implode( ' ', $classes ) ) . '" style="' . esc_attr( $style_attr ) . '">' .
-		$media_html .
-		'<nav class="modu-breadcrumb" aria-label="' . esc_attr__( '?�재 ?�치', 'modu-theme' ) . '">' . $breadcrumb . '</nav>' .
-		'<div class="modu-page-hero__body"><div><h1>' . esc_html( $title ) . '</h1>' . $description_html . '</div>' . $visual_html . wp_kses_post( $tabs ) . '</div>' .
-		'</section>';
+	return modutheme_render_page_hero_markup( $page, $settings );
 }
 add_shortcode( 'modutheme_page_hero', 'modutheme_render_page_hero_shortcode' );
 
