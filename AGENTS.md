@@ -14,9 +14,17 @@
 
 ## 서버 환경 및 배포 설정
 
-- **Live Server**: `https://juswer.mycafe24.com`
-- **Live Theme Path**: `/wp-content/themes/modu-theme`
-- **배포 원칙**: 사용자가 "라이브 반영" 또는 "서버 반영"을 요청하면 `juswer.mycafe24.com`에 반영합니다.
+- **테마 수정·개발 테스트 사이트**: `https://mododev.graphikos.kr/` (NAS WordPress; 2026-09-27 외부 브라우저 접속 확인)
+- 실제 WordPress 화면·편집기·메뉴·기능 확인은 `mododev.graphikos.kr`을 기준으로 합니다. 코드의 자동 테스트와 빌드는 별도로 실행합니다. `modo.local`은 로컬 보조 환경입니다.
+- **관리자 접속**: `https://mododev.graphikos.kr/wp-admin/` (2026-09-27 로그인 후 관리자 대시보드 표시 확인)
+- **NAS 사이트 파일 경로**: `/volume1/docker/wp-migration/data/juswer/www` (NAS SSH로 경로 존재 확인)
+- **NAS SFTP**: Tailscale 경유 접속과 사이트 계정 인증을 확인했습니다. 주소·계정·인증 정보는 Git에서 제외한 `.env.local`과 로컬 연결 메모에만 보관합니다.
+- **NAS 테마 폴더**: 2026-09-29 `modo.local` 이전 후 활성 테마는 SFTP `/wp-content/themes/modu-theme`입니다. 이전 테마 `ktheme-v2` 파일은 비활성 상태로 남아 있습니다.
+- **NAS 컨테이너 / 포트**: `wp-juswer` / `8185` (접속표 기준)
+- **접속 확인(2026-09-29)**: `modo.local` 이전 후 공개 홈페이지와 REST API가 HTTP 200을 반환했고, 발행 페이지 41개가 모두 열렸습니다. 관리자 `juswer` 로그인을 다시 확인했습니다. 상세 접속·백업 결과는 Git에서 제외한 로컬 연결 메모에 기록했습니다.
+- 기존 `dev.local`, `modutheme-clean.local` 관련 문서는 당시 검증 기록입니다. 새 작업의 기본 테스트 주소로 사용하지 않습니다.
+- **카페24**: `juswer.mycafe24.com`은 사용하지 않는 예전 서버입니다. 기존 FTP 배포 스크립트를 개발 NAS에 그대로 실행하지 않습니다.
+- **배포 원칙**: 실제 파일 배포는 대상 사이트와 테마 호환성을 확인한 후 진행합니다. `mododev.graphikos.kr`은 개발·검증 서버입니다.
 
 ## 빌드 / 테스트 / 실행 명령어
 

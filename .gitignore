@@ -12,6 +12,7 @@ build/
 .env.local
 .env.*.local
 !.env.example
+docs/operations/server-connections.local.md
 
 # IDE
 .vscode/

@@ -90,7 +90,7 @@ pnpm test      # clean baseline 검증
 `@sp-tdd` — 각 AC마다 실패 테스트 먼저
 
 ### 5. 디자인 검토 (UI가 있는 경우)
-`@gstack-design-review` — 로컬 URL(`http://localhost:<port>`)로 감사
+`@gstack-design-review` — 테마 수정 화면은 로컬 WordPress `http://modo.local/`에서 감사
 
 ### 6. Verification
 `@sp-verification` — 실제 명령 실행 + 출력 캡처

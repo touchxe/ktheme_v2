@@ -10,7 +10,8 @@ Claude Code의 `$B` 대신 Playwright MCP 사용.
 ## 프로세스
 
 ### 1. 타겟 URL 확인
-- 로컬 dev 서버 (`http://localhost:<port>`)
+- 테마 수정·개발 테스트: `http://modo.local/` (로컬 WordPress)
+- 별도 앱의 개발 서버를 검증하는 경우에만 해당 앱의 `http://localhost:<port>` 사용
 - Preview 배포 (Vercel preview URL)
 - Production
 

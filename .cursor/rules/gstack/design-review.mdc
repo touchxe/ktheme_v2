@@ -10,7 +10,7 @@ Garry Tan의 gstack `/design-review` 스킬 포트. Claude Code의 `$B` Chromium
 ## 사전 요구사항
 
 1. Playwright MCP 설정 (`.cursor/mcp.json`에 등록)
-2. 대상 URL (로컬 `http://localhost:3010` 또는 배포 URL)
+2. 대상 URL (테마 수정·개발 검토는 `http://modo.local/`, 별도 앱이나 배포 검토는 해당 URL)
 3. Git working tree clean (변경사항 커밋됨)
 
 ## 11-Step 프로세스

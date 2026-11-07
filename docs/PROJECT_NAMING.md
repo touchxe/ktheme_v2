@@ -22,6 +22,6 @@
 
 ## 배포 기준
 
-- 라이브 테마 경로: `/wp-content/themes/modu-theme`
+- 이 저장소 테마의 설치 경로: `/wp-content/themes/modu-theme` (2026-09-29 `modo.local` 이전 후 개발 사이트에서 활성화됨)
 - 기본 테마 slug: `modu-theme`
 - 배포 전 기존 WordPress 콘텐츠 타입 데이터의 식별자 이전 여부를 반드시 확인합니다.
