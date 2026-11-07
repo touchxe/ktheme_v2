@@ -759,6 +759,19 @@ header.wp-block-template-part:has(> .modu-topbar + .modu-header) .modu-header {
   color: var(--modu-ink-900);
 }
 
+/* WordPress renders homepage buttons as a wrapper and a nested link. */
+.modu-hero .wp-block-button.modu-button--light > .wp-block-button__link {
+  background: white;
+  color: var(--modu-ink-900);
+  border: 1px solid transparent;
+}
+
+.modu-hero .wp-block-button.modu-button--ghost > .wp-block-button__link {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.42);
+}
+
 .modu-button--ghost {
   color: white;
   border-color: rgba(255,255,255,0.42);
@@ -10388,7 +10401,7 @@ body:is(.page-id-67,.page-id-69) .modu-nav .wp-block-navigation__container > .wp
   font-size: 13px;
 }
 
-.modu-play-button {
+.modu-live-player .modu-play-button {
   display: grid;
   flex: 0 0 auto;
   width: 58px;
@@ -10400,7 +10413,7 @@ body:is(.page-id-67,.page-id-69) .modu-nav .wp-block-navigation__container > .wp
   box-shadow: 0 0 0 8px rgba(255,255,255,0.16);
 }
 
-.modu-play-button svg {
+.modu-live-player .modu-play-button svg {
   width: 23px;
   height: 23px;
   fill: currentColor;

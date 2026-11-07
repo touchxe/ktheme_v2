@@ -19,8 +19,8 @@
         <h1>말씀이 머무는 자리,<br />은혜가 흐르는 공동체.</h1>
         <p>매주 새롭게 부어지는 은혜를 함께 누립니다. 예배와 말씀, 그리고 공동체 안에서 삶이 회복되는 자리로 여러분을 초대합니다.</p>
         <div class="modu-buttons">
-          <a href="/media/" class="modu-button modu-button--light"><span class="modu-button__icon modu-button__icon--play"><svg class="modu-icon modu-icon--xs" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>이번 주 설교 보기</a>
-          <a href="/worship/" class="modu-button modu-button--ghost">예배 시간 안내<svg class="modu-icon modu-icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          <a href="/media/" class="modu-button--play-pill">이번 주 설교 보기</a>
+          <a href="/worship/" class="modu-button--outline-pill">예배 시간 안내<span class="modu-button--outline-pill__arrow" aria-hidden="true">→</span></a>
         </div>
         <dl class="modu-hero-meta">
           <div><dt>설교</dt><dd>「머무름의 영성」</dd></div>

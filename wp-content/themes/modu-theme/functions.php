@@ -25,6 +25,19 @@ if ( ! function_exists( 'modutheme_setup' ) ) {
 }
 add_action( 'after_setup_theme', 'modutheme_setup' );
 
+function modutheme_register_pill_button_styles(): void {
+    register_block_style( 'core/button', array( 'name' => 'modu-play-pill', 'label' => __( 'Play pill', 'modu-theme' ) ) );
+    register_block_style( 'core/button', array( 'name' => 'modu-outline-pill', 'label' => __( 'Outline pill', 'modu-theme' ) ) );
+}
+add_action( 'init', 'modutheme_register_pill_button_styles' );
+
+function modutheme_enqueue_pill_button_styles(): void {
+    $path = get_theme_file_path( 'assets/css/button-styles.css' );
+    wp_enqueue_style( 'modu-theme-button-styles', get_theme_file_uri( 'assets/css/button-styles.css' ), array( 'modu-theme-style' ), (string) filemtime( $path ) );
+}
+add_action( 'wp_enqueue_scripts', 'modutheme_enqueue_pill_button_styles', 20 );
+add_action( 'enqueue_block_editor_assets', 'modutheme_enqueue_pill_button_styles', 20 );
+
 function modutheme_register_content_types(): void {
 	register_post_type(
 		'modutheme_sermon',

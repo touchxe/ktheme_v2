@@ -1,0 +1,144 @@
+/* Reusable WordPress Button variation: white pill with a blue play symbol. */
+.modu-play-pill-preview .modu-library-row__content {
+  padding: 24px;
+  border-radius: 12px;
+  background: #211d26;
+}
+
+.wp-block-button.is-style-modu-play-pill .wp-block-button__link,
+.modu-button--play-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 26px 0 58px;
+  border: 0;
+  border-radius: 9999px;
+  background: #fff;
+  color: var(--modu-ink-900, #0e1320);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.wp-block-button.is-style-modu-play-pill .wp-block-button__link::before,
+.modu-button--play-pill::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--modu-brand-500, #3a64f5);
+  transform: translateY(-50%);
+}
+
+.wp-block-button.is-style-modu-play-pill .wp-block-button__link::after,
+.modu-button--play-pill::after {
+  content: "";
+  position: absolute;
+  left: 32px;
+  top: 50%;
+  width: 0;
+  height: 0;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  border-left: 5px solid #fff;
+  transform: translateY(-50%);
+}
+
+.wp-block-button.is-style-modu-play-pill .wp-block-button__link:hover,
+.modu-button--play-pill:hover {
+  background: #f4f5f7;
+}
+
+.wp-block-button.is-style-modu-play-pill .wp-block-button__link:focus-visible,
+.modu-button--play-pill:focus-visible {
+  outline: 3px solid var(--modu-brand-500, #3a64f5);
+  outline-offset: 4px;
+}
+
+.wp-block-button.is-style-modu-play-pill .wp-block-button__link:active,
+.modu-button--play-pill:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 640px) {
+  .wp-block-button.is-style-modu-play-pill .wp-block-button__link,
+  .modu-button--play-pill {
+    min-height: 48px;
+    padding: 0 20px 0 54px;
+    font-size: 14px;
+  }
+
+  .wp-block-button.is-style-modu-play-pill .wp-block-button__link::before,
+  .modu-button--play-pill::before {
+    left: 16px;
+    width: 28px;
+    height: 28px;
+  }
+
+  .wp-block-button.is-style-modu-play-pill .wp-block-button__link::after,
+  .modu-button--play-pill::after {
+    left: 28px;
+    border-top-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 5px;
+  }
+}
+
+/* Shared companion to the play pill. Both variants work on core/button. */
+.wp-block-button.is-style-modu-outline-pill .wp-block-button__link,
+.modu-button--outline-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-sizing: border-box;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 2px solid rgba(255, 255, 255, 0.42);
+  border-radius: 9999px;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.wp-block-button.is-style-modu-outline-pill .wp-block-button__link:hover,
+.modu-button--outline-pill:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+.wp-block-button.is-style-modu-outline-pill .wp-block-button__link:focus-visible,
+.modu-button--outline-pill:focus-visible {
+  outline: 3px solid var(--modu-brand-500, #3a64f5);
+  outline-offset: 4px;
+}
+.modu-button--outline-pill__arrow {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+}
+@media (max-width: 640px) {
+  .wp-block-button.is-style-modu-outline-pill .wp-block-button__link,
+  .modu-button--outline-pill {
+    min-height: 48px;
+    padding: 0 20px;
+    font-size: 14px;
+  }
+}
+
+.modu-hero .modu-buttons { gap: 12px; }
