@@ -235,6 +235,16 @@ header.wp-block-template-part:has(> .modu-topbar + .modu-header) .modu-header {
   max-height: 52px;
 }
 
+.modu-header .modu-brand--mark-only > span {
+  font-size: 26px;
+}
+
+.modu-header .modu-brand--mark-only > span::before {
+  flex: 0 0 1em;
+  width: 1em;
+  height: 1em;
+}
+
 @media (min-width: 1025px) {
   .modu-header.is-scrolled .modu-brand--mark-only img {
     width: 148px;
